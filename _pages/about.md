@@ -18,7 +18,7 @@ Feel free
 to reach out if you're looking for guidance or collaboration!
 
 2026
- * There is a new paper that came out, CHERI-D, not from me, for accelerating temporal safety. I believe it needs a little rephrasing about PICASSO performance and revocation counter. So I wrote an open statement about clarification for PICASSO :) You can find in my blogs. 
+ * There is a new paper that came out, CHERI-D, not from me, for accelerating temporal safety. I believe it needs a little rephrasing about PICASSO performance and revocation counter. So I wrote an open statement about clarification for PICASSO :) check out [picasso-cheri-d](https://gulmezmerve.github.io/posts/2026/06/picasso/)
  
  * PICASSO got accepted to USENIX security. Thanks all the collabarator! 
  	Getting the out-of-order core working: Hossam ElAtali; compatibility with current sealing: Håkan Englund; improving performance with microarchitectural caching: Jonathan Woodruff. CheriBSD implementation: Ruben Sturm, and myself pushing code into every part of the codebase 😅. Endless annotated feedback: N. Asokan. Holding us all together: Thomas! 
