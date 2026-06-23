@@ -1,6 +1,6 @@
 ---
 title: 'picasso-cheri-d'
-date: 2022-02-19
+date: 2026-06-19
 permalink: /posts/2026/06/picasso/
 tags:
   - cheri
