@@ -1,0 +1,43 @@
+{% comment %}
+  Google Scholar (Highwire Press) citation metadata.
+
+  Emitted only when a page declares a `citation_meta` block in its front matter,
+  so this include is inert on every other page. See _pages/phd-thesis.md for an
+  example. Scholar requires citation_pdf_url to be an absolute URL served from
+  the same host as the page carrying these tags.
+
+  Supported keys: title, authors (list), date ("YYYY/MM/DD", quoted), online_date,
+  dissertation_institution, technical_report_institution, journal_title,
+  conference_title, volume, issue, firstpage, lastpage, publisher, doi, isbn,
+  issn, language, keywords, pdf, abstract_url.
+{% endcomment %}
+
+{% if page.citation_meta %}
+  {% assign cite = page.citation_meta %}
+  {% assign cite_base = site.url | append: site.baseurl %}
+
+  <!-- begin Google Scholar citation metadata -->
+  <meta name="citation_title" content="{{ cite.title | markdownify | strip_html | strip_newlines | escape_once }}">
+  {% for author in cite.authors %}
+  <meta name="citation_author" content="{{ author | escape_once }}">
+  {% endfor %}
+  {% if cite.date %}<meta name="citation_publication_date" content="{{ cite.date }}">{% endif %}
+  {% if cite.online_date %}<meta name="citation_online_date" content="{{ cite.online_date }}">{% endif %}
+  {% if cite.dissertation_institution %}<meta name="citation_dissertation_institution" content="{{ cite.dissertation_institution | escape_once }}">{% endif %}
+  {% if cite.technical_report_institution %}<meta name="citation_technical_report_institution" content="{{ cite.technical_report_institution | escape_once }}">{% endif %}
+  {% if cite.journal_title %}<meta name="citation_journal_title" content="{{ cite.journal_title | escape_once }}">{% endif %}
+  {% if cite.conference_title %}<meta name="citation_conference_title" content="{{ cite.conference_title | escape_once }}">{% endif %}
+  {% if cite.volume %}<meta name="citation_volume" content="{{ cite.volume }}">{% endif %}
+  {% if cite.issue %}<meta name="citation_issue" content="{{ cite.issue }}">{% endif %}
+  {% if cite.firstpage %}<meta name="citation_firstpage" content="{{ cite.firstpage }}">{% endif %}
+  {% if cite.lastpage %}<meta name="citation_lastpage" content="{{ cite.lastpage }}">{% endif %}
+  {% if cite.publisher %}<meta name="citation_publisher" content="{{ cite.publisher | escape_once }}">{% endif %}
+  {% if cite.doi %}<meta name="citation_doi" content="{{ cite.doi }}">{% endif %}
+  {% if cite.isbn %}<meta name="citation_isbn" content="{{ cite.isbn }}">{% endif %}
+  {% if cite.issn %}<meta name="citation_issn" content="{{ cite.issn }}">{% endif %}
+  <meta name="citation_language" content="{{ cite.language | default: 'en' }}">
+  {% if cite.keywords %}<meta name="citation_keywords" content="{{ cite.keywords | escape_once }}">{% endif %}
+  {% if cite.abstract_url %}<meta name="citation_abstract_html_url" content="{{ cite.abstract_url }}">{% else %}<meta name="citation_abstract_html_url" content="{{ page.url | replace: '/index.html', '/' | prepend: cite_base }}">{% endif %}
+  {% if cite.pdf %}<meta name="citation_pdf_url" content="{% if cite.pdf contains '://' %}{{ cite.pdf }}{% else %}{{ cite.pdf | prepend: cite_base }}{% endif %}">{% endif %}
+  <!-- end Google Scholar citation metadata -->
+{% endif %}

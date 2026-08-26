@@ -15,20 +15,21 @@ You can also find my articles on <u><a href="{{site.author.googlescholar}}">my G
 
 ### 2025
 
-**[Shining Light on Critical Gaps in Memory-Safety: From Programming Language to Hardware](/files/author_version/gulmez_thesis_final.pdf)**  
+**[Shining Light on Critical Gaps in Memory-Safety: From Programming Language to Hardware](/publications/phd-thesis/)**  
 **Merve Gülmez**  
 *PhD Thesis, KU Leuven, Belgium, 2025*  
-[[PDF]](/files/author_version/gulmez_thesis_final.pdf)
+[[Abstract]](/publications/phd-thesis/) &nbsp; [[PDF]](/files/author_version/gulmez_thesis_final.pdf) &nbsp; [[Lirias]](https://lirias.kuleuven.be/4274569&lang=en)
 
 <details>
 <summary>BibTeX</summary>
 <pre>
 @phdthesis{gulmez2025phd,
   title = {Shining Light on Critical Gaps in Memory-Safety: From Programming Language to Hardware},
-  author = {G{\"u}lmez, Merve and Joosen, Wouter and M{\"u}hlberg, Jan Tobias and Baumann, Christoph},
+  author = {G{\"u}lmez, Merve},
   school = {KU Leuven},
   address = {Leuven, Belgium},
   year = {2025},
+  month = dec,
   url = {https://lirias.kuleuven.be/4274569&lang=en}
 }
 </pre>
