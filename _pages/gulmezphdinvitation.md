@@ -2,6 +2,8 @@
 title: 
 permalink: /gulmezphdinvitation/
 author_profile: false
+description: "PhD defense of Merve Gülmez — “Shining Light on Critical Gaps in Memory-Safety” — Arenberg Castle, Leuven, 10 December 2025."
+
 ---
 
 

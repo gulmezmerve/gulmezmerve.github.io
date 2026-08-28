@@ -5,6 +5,8 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+description: "Curriculum vitae of Merve Gülmez: security researcher at Ericsson Research, PhD in Computer Science from KU Leuven, working on memory safety and CHERI."
+
 ---
 
 {% include base_path %}

@@ -3,6 +3,8 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+description: "Peer-reviewed publications by Merve Gülmez on memory safety, CHERI capability hardware, in-process isolation, and Rust — including PICASSO, Mon CHÉRI, BLACKOUT, and SDRaD."
+
 ---
 
 {% if site.author.googlescholar %}
@@ -12,6 +14,53 @@ You can also find my articles on <u><a href="{{site.author.googlescholar}}">my G
 ---
 
 ## Security & Systems
+
+### 2026 
+**[PICASSO: Scaling CHERI Use-After-Free Protection to Millions of Allocations using Colored Capabilities](https://www.usenix.org/conference/usenixsecurity26/presentation/guelmez)**  
+
+**Merve Gülmez**, Ruben Sturm, Hossam ElAtali, Håkan Englund, Jonathan Woodruff, N. Asokan, Thomas Nyman
+
+*35th USENIX Security Symposium (USENIX Security 26)*  
+[[PDF]](/files/author_version/2026_picasso.pdf) &nbsp; [[arXiv]](https://arxiv.org/pdf/2602.09131) &nbsp; [[Talk]](https://www.youtube.com/watch?v=kkjG78h1KQk) &nbsp; [[Artifact]](https://github.com/coloredcapabilities)
+
+<details>
+<summary>BibTeX</summary>
+<pre>
+{% raw %}@inproceedings {gulmez_2026,
+author = {Merve G{\"u}lmez and Ruben Sturm and Hossam ElAtali and H{\r a}kan Englund and Jonathan Woodruff and N. Asokan and Thomas Nyman},
+title = {{PICASSO}: Scaling {CHERI} {Use-After-Free} Protection to Millions of Allocations using Colored Capabilities},
+booktitle = {35th USENIX Security Symposium (USENIX Security 26)},
+year = {2026},
+address = {Baltimore, MD},
+url = {https://www.usenix.org/conference/usenixsecurity26/presentation/guelmez},
+publisher = {USENIX Association},
+month = aug
+}{% endraw %}
+</pre>
+</details>
+
+**[Secpoline: A Scalable Approach to Build Secure In-Process Syscall Interposers](https://www.usenix.org/conference/usenixsecurity26/presentation/sturm)**  
+
+Ruben Sturm, Anton Schelfhout, **Merve Gülmez**, Adriaan Jacobs, Stijn Volckaert
+
+*35th USENIX Security Symposium (USENIX Security 26), Baltimore, MD, 2026*  
+[[PDF]](/files/author_version/2026_sturm_secpoline.pdf) &nbsp; [[USENIX]](https://www.usenix.org/conference/usenixsecurity26/presentation/sturm) &nbsp; [[GitHub]](https://github.com/lazypoline/secpoline)
+
+<details>
+<summary>BibTeX</summary>
+<pre>
+{% raw %}@inproceedings {sturm_2026,
+author = {Ruben Sturm and Anton Schelfhout and Merve G{\"u}lmez and Adriaan Jacobs and Stijn Volckaert},
+title = {Secpoline: A Scalable Approach to Build Secure {In-Process} Syscall Interposers},
+booktitle = {35th USENIX Security Symposium (USENIX Security 26)},
+year = {2026},
+address = {Baltimore, MD},
+url = {https://www.usenix.org/conference/usenixsecurity26/presentation/sturm},
+publisher = {USENIX Association},
+month = aug
+}{% endraw %}
+</pre>
+</details>
 
 ### 2025
 
@@ -23,7 +72,7 @@ You can also find my articles on <u><a href="{{site.author.googlescholar}}">my G
 <details>
 <summary>BibTeX</summary>
 <pre>
-@phdthesis{gulmez2025phd,
+{% raw %}@phdthesis{gulmez2025phd,
   title = {Shining Light on Critical Gaps in Memory-Safety: From Programming Language to Hardware},
   author = {G{\"u}lmez, Merve},
   school = {KU Leuven},
@@ -31,7 +80,7 @@ You can also find my articles on <u><a href="{{site.author.googlescholar}}">my G
   year = {2025},
   month = dec,
   url = {https://lirias.kuleuven.be/4274569&lang=en}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -45,7 +94,7 @@ Hossam ElAtali, **Merve Gülmez**, Thomas Nyman, N. Asokan
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{ElAtali25a,
+{% raw %}@inproceedings{ElAtali25a,
   author    = {ElAtali, Hossam and Gülmez, Merve and Nyman, Thomas and Asokan, N.},
   title     = {BLACKOUT: Data-Oblivious Computation with Blinded Capabilities},
   booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and
@@ -59,7 +108,7 @@ Hossam ElAtali, **Merve Gülmez**, Thomas Nyman, N. Asokan
   url       = {https://doi.org/10.1145/3719027.3765169},
   publisher = {Association for Computing Machinery},
   address   = {New York, NY, USA}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -73,7 +122,7 @@ Hossam ElAtali, **Merve Gülmez**, Thomas Nyman, N. Asokan
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{Gulmez25a,
+{% raw %}@inproceedings{Gulmez25a,
   author    = {Gülmez, Merve and Englund, Håkan and Mühlberg, Jan Tobias and Nyman, Thomas},
   title     = {Mon CHÉRI: Mitigating Uninitialized Memory Access with Conditional Capabilities},
   booktitle = {46th IEEE Symposium on Security and Privacy (S\&P 2025)},
@@ -85,7 +134,7 @@ Hossam ElAtali, **Merve Gülmez**, Thomas Nyman, N. Asokan
   url       = {https://doi.ieeecomputersociety.org/10.1109/SP61157.2025.00133},
   publisher = {IEEE Computer Society},
   address   = {Los Alamitos, CA, USA}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -99,7 +148,7 @@ Hugo Depuydt, **Merve Gülmez**, Thomas Nyman, Jan Tobias Mühlberg
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{Depyudt25,
+{% raw %}@inproceedings{Depyudt25,
   author    = {Depuydt, Hugo and Gülmez, Merve and Nyman, Thomas and Mühlberg, Jan Tobias},
   title     = {Do We Still Need Canaries in the Coal Mine?
                Measuring Shadow Stack Effectiveness in Countering Stack Smashing},
@@ -111,7 +160,7 @@ Hugo Depuydt, **Merve Gülmez**, Thomas Nyman, Jan Tobias Mühlberg
   url       = {https://doi.org/10.1007/978-3-032-00627-1_10},
   publisher = {Springer Nature Switzerland},
   address   = {Cham}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -127,14 +176,14 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{Jacobs2024a,
+{% raw %}@inproceedings{Jacobs2024a,
   title={System Call Interposition Without Compromise},
   author={Jacobs, Adriaan and G{\"u}lmez, Merve and Andries, Alicia and Volckaert, Stijn and Voulimeneas, Alexios},
   booktitle={54th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)}, 
   year={2024},
   pages={183-194},
   doi={10.1109/DSN58291.2024.00030}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -150,7 +199,7 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{Gulmez23d,
+{% raw %}@inproceedings{Gulmez23d,
   author    = {Gülmez, Merve and Nyman, Thomas and Baumann, Christoph and Mühlberg, Jan Tobias},
   title     = {Friend or Foe Inside? Exploring In-Process Isolation to
                Maintain Memory Safety for Unsafe Rust},
@@ -163,7 +212,7 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
   url       = {https://doi.ieeecomputersociety.org/10.1109/SecDev56634.2023.00020},
   publisher = {IEEE Computer Society},
   address   = {Los Alamitos, CA, USA}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -177,7 +226,7 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{Gulmez23a,
+{% raw %}@inproceedings{Gulmez23a,
   author    = {Gülmez, Merve and Nyman, Thomas and Baumann, Christoph and Mühlberg, Jan Tobias},
   title     = {Rewind \& Discard: Improving Software Resilience Using Isolated Domains},
   booktitle = {Proceedings of 53rd Annual IEEE/IFIP International Conference on
@@ -192,7 +241,7 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
   url       = {http://doi.org/10.1109/DSN58367.2023.00046},
   publisher = {IEEE Computer Society},
   address   = {Washington, DC, USA}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -206,7 +255,7 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{Gulmez23b,
+{% raw %}@inproceedings{Gulmez23b,
   author    = {Gülmez, Merve and Nyman, Thomas and Baumann, Christoph and Mühlberg, Jan Tobias},
   title     = {Exploring the Environmental Benefits of In-Process Isolation for
                Software Resilience},
@@ -222,7 +271,7 @@ Adriaan Jacobs, **Merve Gülmez**, Alicia Andries, Stijn Volckaert, Alexios Voul
   url       = {http://doi.org/10.1109/DSN-S58398.2023.00056},
   publisher = {IEEE Computer Society},
   address   = {Washington, DC, USA}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -236,7 +285,7 @@ Fieke Jansen, **Merve Gülmez**, Becky Kazansky, Narmine Abou Bakari, Claire Fer
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{jansen_2023_climate_digital_justice,
+{% raw %}@inproceedings{jansen_2023_climate_digital_justice,
   title = {The {Climate} {Crisis} is a {Digital} {Rights} {Crisis}: {Exploring} the {Civil}-{Society} {Framing} of {Two} {Intersecting} {Disasters}},
   doi = {10.21428/bf6fb269.b4704652},
   booktitle = {Proceedings of the 9th Workshop on {Computing} within {Limits} (LIMITS 2023)},
@@ -244,7 +293,7 @@ Fieke Jansen, **Merve Gülmez**, Becky Kazansky, Narmine Abou Bakari, Claire Fer
   author = {Jansen, Fieke and G{\"u}lmez, Merve and Kazansky, Becky and Bakari, Narmine Abou and Fernandez, Claire and Kingaby, Harriet and M{\"u}hlberg, Jan Tobias},
   year = {2023},
   url = {https://www.beetzsee.de/posts/papers/2023-limits-digital-rights.pdf}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -266,7 +315,7 @@ Fieke Jansen, **Merve Gülmez**, Becky Kazansky, Narmine Abou Bakari, Claire Fer
 <details>
 <summary>BibTeX</summary>
 <pre>
-@inproceedings{10.1007/978-3-030-70866-5_14,
+{% raw %}@inproceedings{10.1007/978-3-030-70866-5_14,
   author = {Turhan, Merve and {\"O}zt{\"u}rk, Ersin and {\c{C}}{\i}rpan, Hakan Ali},
   booktitle = {Machine Learning for Networking},
   editor = {Renault, {\'E}ric and Boumerdassi, Selma and M{\"u}hlethaler, Paul},
@@ -275,7 +324,7 @@ Fieke Jansen, **Merve Gülmez**, Becky Kazansky, Narmine Abou Bakari, Claire Fer
   publisher = {Springer International Publishing},
   title = {Deep Learning-Aided Spatial Multiplexing with Index Modulation},
   year = {2021}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -290,14 +339,14 @@ Fieke Jansen, **Merve Gülmez**, Becky Kazansky, Narmine Abou Bakari, Claire Fer
 <details>
 <summary>BibTeX</summary>
 <pre>
-@INPROCEEDINGS{8904193,
+{% raw %}@INPROCEEDINGS{8904193,
   author={Turhan, Merve and Öztürk, Ersin and Çırpan, Hakan Ali},
   booktitle={2019 IEEE 30th Annual International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)}, 
   title={Deep Convolutional Learning-Aided Detector for Generalized Frequency Division Multiplexing with Index Modulation}, 
   year={2019},
   pages={1-6},
   doi={10.1109/PIMRC.2019.8904193}
-}
+}{% endraw %}
 </pre>
 </details>
 
@@ -310,9 +359,9 @@ Fieke Jansen, **Merve Gülmez**, Becky Kazansky, Narmine Abou Bakari, Claire Fer
 
 ## Theses
 
-**[Deep Learning-Aided Data Detection for Future Wireless Communication Systems](/files/master_thesis.pdf)**  
+**[Deep Learning-Aided Data Detection for Future Wireless Communication Systems](/files/2020_gulmez_ms_thesis.pdf)**  
 *Master's Thesis, Istanbul Technical University, 2021*  
-[[PDF]](/files/master_thesis.pdf)
+[[PDF]](/files/2020_gulmez_ms_thesis.pdf)
 
 ---
 

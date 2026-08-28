@@ -6,6 +6,9 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+description: "Merve Gülmez — security researcher at Ericsson Research in Stockholm. Memory safety, software resilience, CHERI capability hardware, and Rust. PhD in Computer Science, KU Leuven."
+seo_title: "Merve Gülmez — Memory Safety and Systems Security Researcher"
+
 ---
 
 
@@ -18,11 +21,15 @@ Feel free
 to reach out if you're looking for guidance or collaboration!
 
 2026
- * There is a new paper that came out, CHERI-D, not from me, for accelerating temporal safety. I believe it needs a little rephrasing about PICASSO performance and revocation counter. So I wrote an open statement about clarification for PICASSO :) check out [picasso-cheri-d](https://gulmezmerve.github.io/posts/2026/06/picasso/)
- 
- * PICASSO got accepted to USENIX security. Thanks all the collabarator! 
+
+  * Happy to join USENIX Security (Baltimore, USA) with two papers :) PICASSO and Secpoline, plus a poster presentation, "CHERI under Fault Injection", at the co-located WOOT workshop. More info on the [publications page](/publications/). 
+  
+
+  * PICASSO got accepted to USENIX security. Thanks to all the collaborators! 
  	Getting the out-of-order core working: Hossam ElAtali; compatibility with current sealing: Håkan Englund; improving performance with microarchitectural caching: Jonathan Woodruff. CheriBSD implementation: Ruben Sturm, and myself pushing code into every part of the codebase 😅. Endless annotated feedback: N. Asokan. Holding us all together: Thomas! 
-	* Our artifact: [colored artifact](https://github.com/coloredcapabilities)
+	* Our artifact: [colored artifact](https://github.com/coloredcapabilities) (awarded the Artifacts Available, Functional, and Reproduced badges)
+
+  * Happy to give a joint talk with Thomas Nyman on PICASSO at CHERI Blossoms 2026: ["PICASSO: Scaling CHERI Use-After-Free Protection to Millions of Allocations"](https://www.youtube.com/watch?v=kkjG78h1KQk).
  
 2025
 
@@ -101,4 +108,4 @@ I  believe we created strong synergy with our co-authors.
   
   * I attended the Summer School on Security Testing and Verification at KU Leuven. I did a poster presentation there; please check out [here](../files/SDROB_Poster-E-5CG2171BCR.pdf) 
   * ["Unlimited Lives: Secure In-Process Rollback with Isolated Domains"](https://arxiv.org/pdf/2205.03205.pdf) is out! 
-  * I got the IEEE Comsoc Turkey Master Thesis Award; you can find my thesis [here](../files/master_thesis) 
+  * I got the IEEE Comsoc Turkey Master Thesis Award; you can find my thesis [here](/files/2020_gulmez_ms_thesis.pdf) 

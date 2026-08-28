@@ -3,6 +3,8 @@ layout: archive
 title: "Study Notes"
 permalink: /notes/
 author_profile: true
+description: "Talks and conference presentations by Merve Gülmez on memory safety, CHERI, and software resilience."
+
 ---
 
 {% include base_path %}

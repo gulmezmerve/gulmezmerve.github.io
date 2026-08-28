@@ -2,6 +2,8 @@
 title: "Shining Light on Critical Gaps in Memory-Safety: From Programming Language to Hardware"
 permalink: /publications/phd-thesis/
 author_profile: true
+redirect_from:
+  - /dissertation/
 excerpt: "PhD thesis, KU Leuven, 2025. Secure rewind and discard of isolated domains, memory safety for unsafe Rust, and conditional capabilities for CHERI."
 citation_meta:
   title: "Shining Light on Critical Gaps in Memory-Safety: From Programming Language to Hardware"
