@@ -15,6 +15,27 @@ You can also find my articles on <u><a href="{{site.author.googlescholar}}">my G
 
 ## Security & Systems
 
+### 2027 
+
+**[PRISM: Lightweight Enclave Isolation with Prismatic Capabilities](https://arxiv.org/abs/2608.26367)**  
+
+**Merve Gülmez**, Adam Caulfield, Håkan Englund, N. Asokan, Thomas Nyman
+
+*Network and Distributed System Security (NDSS) Symposium (NDSS 2027)*  
+[[PDF]](https://arxiv.org/pdf/2608.26367) &nbsp; [[arXiv]](https://arxiv.org/abs/2608.26367)
+
+<details>
+<summary>BibTeX</summary>
+<pre>
+{% raw %}@inproceedings {gulmez_2027,
+author = {Merve G{\"u}lmez and Adam Caulfield and H{\r a}kan Englund and N. Asokan and Thomas Nyman},
+title = {{PRISM}: Lightweight Enclave Isolation with Prismatic Capabilities},
+booktitle = {Network and Distributed System Security (NDSS) Symposium (NDSS 2027)},
+year = {2027}
+}{% endraw %}
+</pre>
+</details>
+
 ### 2026 
 **[PICASSO: Scaling CHERI Use-After-Free Protection to Millions of Allocations using Colored Capabilities](https://www.usenix.org/conference/usenixsecurity26/presentation/guelmez)**  
 

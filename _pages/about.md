@@ -17,10 +17,13 @@ I am a security researcher at Ericsson, actively participating in the ETSI memor
 My research focuses on memory-safety hardening and improving software resilience.
 I'm always happy to pitch ideas for master's theses and PhD projects! 
 
-Feel free
-to reach out if you're looking for guidance or collaboration!
+Feel free to reach out if you're looking for guidance or collaboration!
 
 2026
+  * Our paper "PRISM: Lightweight Enclave Isolation with Prismatic Capabilities" was accepted to NDSS 2027 — with no major or minor revision, which has never happened to me before! I was so stubborn about not working on TEEs, since they were outside my comfort zone, but thanks to my co-authors Adam, Håkan, Asokan, and Thomas for encouraging me and bearing with me :) More info on the [publications page](/publications/).
+
+  * I can feel that I have grown a little: I am happy to have been promoted to Senior Security Researcher at Ericsson. It has been a long journey, though. Big thanks to my manager for recognising my work!
+
 
   * Happy to join USENIX Security (Baltimore, USA) with two papers :) PICASSO and Secpoline, plus a poster presentation, "CHERI under Fault Injection", at the co-located WOOT workshop. More info on the [publications page](/publications/). 
   
